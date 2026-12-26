@@ -5,12 +5,12 @@
   "type": "commonjs",
   "homepage": "https://ahmad-abudllah-ahmad.github.io/working-teacher-revies",
   "scripts": {
-    "dev": "node init && vite",
-    "build": "node init && tsc && vite build",
+    "dev": "node initiate && vite",
+    "build": "node initiate && tsc && vite build",
     "preview": "vite preview",
     "lint": "eslint src --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
     "server": "node server.js",
-    "start": "node init && concurrently \"npm run dev\" \"npm run server\"",
+    "start": "node initiate && concurrently \"npm run dev\" \"npm run server\"",
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist"
   },
